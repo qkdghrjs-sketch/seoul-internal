@@ -583,3 +583,17 @@ img{max-width:100%;display:block}
   .dv-time{font-size:.84rem}
   .dv-time th,.dv-time td{padding:9px 0}
 }
+
+/* 2026-12-14 진료시간 — 의료진별 진료 일정 */
+.sch-doc th,.sch-doc td{text-align:center}
+.sch-doc tbody th{background:#f3f6fb;color:#1d2b45;font-weight:600}
+.sch-doc tbody th b{display:block;font-size:.95em;color:#1d4f9f}
+.sch-doc tbody tr.pm td,.sch-doc tbody tr.pm th{border-bottom:2px solid #d9e2ef}
+.sch-doc td.on{color:#1d7a4f;font-weight:600}
+.sch-doc td.off{color:#a0a8b6;background:#f4f5f7}
+.sch-doc tr:hover{background:inherit}
+.sch-note{font-size:.88rem;color:#5a6676;margin-top:8px}
+
+/* 2026-12-14 휴대폰 가로 넘침: 격자 안 본문이 표 너비만큼 늘어나지 않게 */
+.subpage-layout>*{min-width:0}
+@media(max-width:768px){.table-wrap .sch-doc{white-space:normal;table-layout:fixed;font-size:.74rem}.sch-doc th,.sch-doc td{padding:8px 1px}.sch-doc thead th:first-child{width:62px}.sch-doc thead th:nth-child(2){width:34px}.sch-doc tbody th b{font-size:.92em}}
